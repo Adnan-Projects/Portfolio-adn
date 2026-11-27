@@ -33,6 +33,7 @@ export const projects: Project[] = [
       "TalentBridge is a social-impact platform connecting underprivileged children's talents with volunteers and sponsors through mentorship, donations, and opportunities for growth.",
     longDescription:
       "TalentBridge is a social-impact platform designed to empower orphaned and underprivileged children by connecting their talents with opportunities. The platform bridges the gap between talented children and volunteers or sponsors who can provide sports equipment, musical instruments, educational resources, and personalized tutoring. It features an interactive admin dashboard for managing students, volunteers, sponsors, donations, and intelligent volunteer-student matching based on skills and interests.",
+    image: "/images/talentbridge.png",
     technologies: ["Next.js", "React", "Tailwind CSS", "JavaScript","Framer Motion"],
     githubUrl: "https://github.com/Adnan-Projects/talentbridge",
     liveUrl: "https://talentbridge-brown.vercel.app/",
